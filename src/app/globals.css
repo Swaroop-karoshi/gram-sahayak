@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-inter: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-kannada: 'Noto Sans Kannada', 'Nirmala UI', 'Tunga', system-ui, sans-serif;
+    --background: 40 33% 98%;
+    --foreground: 220 26% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 26% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 26% 14%;
+    --primary: 154 43% 18%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 142 35% 94%;
+    --secondary-foreground: 154 43% 18%;
+    --muted: 142 18% 93%;
+    --muted-foreground: 215 16% 42%;
+    --accent: 24 91% 48%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 46%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 145 16% 86%;
+    --input: 145 16% 86%;
+    --ring: 154 43% 26%;
+    --radius: 1rem;
+  }
+
+  html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream text-foreground antialiased;
+    min-height: 100vh;
+  }
+
+  :lang(kn) {
+    line-height: 1.65;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Minimum 48px touch target helper */
+.touch-target {
+  min-height: 48px;
+  min-width: 48px;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

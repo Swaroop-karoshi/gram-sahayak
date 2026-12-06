@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#EDF6F0"/>
+  <ellipse cx="200" cy="260" rx="150" ry="22" fill="#D8EBE0"/>
+  <!-- Sun -->
+  <circle cx="330" cy="64" r="28" fill="#FFEDD5"/>
+  <circle cx="330" cy="64" r="18" fill="#EA580C" opacity="0.85"/>
+  <!-- Rural house silhouette -->
+  <path d="M48 210V152L96 120L144 152V210H48Z" fill="#B2D7C2"/>
+  <path d="M40 154L96 116L152 154" stroke="#2D6A4F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="84" y="174" width="24" height="36" rx="4" fill="#1B4332"/>
+  <!-- Family figures looking at smartphone -->
+  <circle cx="195" cy="128" r="20" fill="#1B4332"/>
+  <path d="M168 232C168 192 178 158 195 158C212 158 222 192 222 232H168Z" fill="#2D6A4F"/>
+  <circle cx="246" cy="136" r="18" fill="#1B4332"/>
+  <path d="M222 232C222 196 232 164 246 164C260 164 270 196 270 232H222Z" fill="#D97706"/>
+  <circle cx="290" cy="166" r="13" fill="#1B4332"/>
+  <path d="M273 232C273 206 280 186 290 186C300 186 307 206 307 232H273Z" fill="#4E9A72"/>
+  <!-- Glowing smartphone -->
+  <rect x="208" y="168" width="26" height="42" rx="5" fill="#1F2937"/>
+  <rect x="211" y="172" width="20" height="32" rx="3" fill="#FAF9F6"/>
+  <path d="M216 184H226M216 190H224" stroke="#2D6A4F" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="221" cy="178" r="2.5" fill="#EA580C"/>
+</svg>

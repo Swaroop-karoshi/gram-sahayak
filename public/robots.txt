@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /en/admin/
+Disallow: /kn/admin/
+Disallow: /en/dashboard/
+Disallow: /kn/dashboard/

@@ -1,0 +1,21 @@
+{
+  "name": "GramSahayak — ಗ್ರಾಮ ಸಹಾಯಕ್",
+  "short_name": "GramSahayak",
+  "description": "Free Kannada-first government scheme discovery platform for Belagavi & Karnataka families.",
+  "start_url": "/kn",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#1B4332",
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
